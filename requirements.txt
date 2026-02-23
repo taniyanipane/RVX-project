@@ -1,0 +1,12 @@
+torch
+speechrecognition
+pyttsx3
+python-docx
+arxiv
+sympy
+networkx
+lxml
+fsspec
+filelock
+feedparser
+PyAudio
